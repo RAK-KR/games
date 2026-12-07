@@ -108,5 +108,13 @@ const GAMES = [
     desc: "간단하게 만들어본 격투 게임",
     tags: ["2D", "격투", "싱글"],
     color: "#e5484d"
+  },
+  {
+    title: "빈칸섬 BLANK ISLE",
+    url: "https://rak-kr.github.io/blank-isle/",
+    image: "img/blank-isle.jpg",
+    desc: "지도를 그리며 섬을 되찾는 두 화면 액션 어드벤처",
+    tags: ["2D", "어드벤처", "싱글"],
+    color: "#9bbc0f"
   }
 ];
